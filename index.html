@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="site.css?v=16" />
+    <link rel="stylesheet" href="site.css?v=17" />
   </head>
   <body>
     <div class="band band--hero">
@@ -23,11 +23,11 @@
         <p class="brand">zdeck</p>
         <h1>タブレットから、ZBrush を操作する</h1>
         <p class="lede">
-          同じ Wi‑Fi 上の PC に接続し、カスタムデッキでブラシやジオメトリを素早く叩くためのコントローラーです。
+          スマホ・タブレットをそのまま左手デバイスに。ユーザフレンドリーで直感的な操作が楽しめます。
         </p>
         <div class="cta">
-          <a class="btn btn--primary" href="#get">入手する</a>
-          <a class="btn btn--ghost" href="#features">できること</a>
+          <a class="btn btn--primary" href="#get">インストール方法</a>
+          <a class="btn btn--ghost" href="#features">機能一覧</a>
         </div>
       </div>
       <div class="hero__visual" aria-hidden="true">
@@ -42,7 +42,7 @@
 
     <main>
       <section id="get" class="section">
-        <h2>入手</h2>
+        <h2>インストール方法</h2>
         <p class="section__lede section__lede--strong">
           利用には、<strong>モバイルアプリ</strong>と<strong>PC クライアント</strong>の両方が必要です。
         </p>
@@ -91,7 +91,7 @@
           <article class="surface pair-panel" id="pc">
             <h3>PC クライアント</h3>
             <p class="pair-panel__lede">
-              ZBrush が入っている PC に入れます。Windows / macOS とも <strong>1本</strong>のクライアントで、検出した ZBrush に合わせて接続します（バージョン別の exe はありません）。
+              ZBrushとモバイル端末を接続するため、以下をPCにインストールして起動してください。
             </p>
             <div class="os-block">
               <h4 class="os-block__label">Windows</h4>
@@ -125,13 +125,36 @@
       </section>
 
       <section id="features" class="section">
-        <h2>できること</h2>
-        <ul class="feature-list">
-          <li>カスタムデッキで press / slider / stepper を配置</li>
-          <li>同一 Wi‑Fi 上の PC を自動検出（手動 IP も可）</li>
-          <li>ZBrush 2026（Python）と 2022–2025（ZScript）に対応</li>
-          <li>シート分割・グリッド調整で手元の作業に合わせる</li>
-        </ul>
+        <h2>機能一覧</h2>
+        <div class="price-row">
+          <article class="surface price-card">
+            <h3>共通</h3>
+            <p class="feature-card__note">すべてのプラン</p>
+            <ul>
+              <li>カスタムデッキに ZBrush コマンドを配置</li>
+              <li>同一 Wi‑Fi 上の PC を自動検出（手動 IP も可）</li>
+              <li>ZBrush 2026（Python）と 2022–2025（ZScript）に対応</li>
+            </ul>
+          </article>
+          <article class="surface price-card">
+            <h3>Lite</h3>
+            <p class="feature-card__note">日常使いの本線</p>
+            <ul>
+              <li>タイル数・グリッドサイズを自由に調整</li>
+              <li>スライダーや状態表示など、連続値・状態の操作</li>
+              <li>試用終了後も操作を継続</li>
+            </ul>
+          </article>
+          <article class="surface price-card">
+            <h3>Pro</h3>
+            <p class="feature-card__note">Lite に加えて</p>
+            <ul>
+              <li>シートを最大 50 枚まで作成・切り替え</li>
+              <li>グループタイル（まとめて呼び出す）</li>
+              <li>マルチアクション（複数コマンドを一連で実行）</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
       <section id="pricing" class="section">
@@ -141,26 +164,26 @@
             <h3>Free</h3>
             <p class="price"><span class="price__value">¥0</span></p>
             <ul>
-              <li>シート 2 枚まで</li>
-              <li>シートあたりの割当 8 まで</li>
-              <li>グリッドは 6 まで</li>
+              <li>シート 1 枚 / タイル 8 個まで / グリッド 6 まで</li>
               <li>初回起動から 3 日間は操作可能（終了後はロック。レイアウトは保持）</li>
             </ul>
           </article>
           <article class="surface price-card">
-            <h3>Pro</h3>
-            <p class="price"><span class="price__value">¥1,600</span><span class="price__unit">買い切り</span></p>
+            <h3>Lite</h3>
+            <p class="price"><span class="price__value">¥980</span><span class="price__unit">買い切り</span></p>
             <ul>
-              <li>レイアウト制限なし</li>
-              <li>無期限で利用可能</li>
+              <li>タイル数・グリッド制限なし（シートは 1 枚）</li>
+              <li>スライダーや状態表示など、日常使いの操作が使えます</li>
+              <li>試用ロックを解除</li>
             </ul>
           </article>
           <article class="surface price-card">
-            <h3>Pro+</h3>
-            <p class="price"><span class="price__value">¥2,400</span><span class="price__unit">/ 年</span></p>
+            <h3>Pro</h3>
+            <p class="price"><span class="price__value">¥2,980</span><span class="price__unit">買い切り</span></p>
             <ul>
-              <li>Pro の内容をすべて含む</li>
-              <li>継続利用向けの追加特典（予定）</li>
+              <li>Lite の内容をすべて含む</li>
+              <li>シートを最大 50 枚まで作成</li>
+              <li>グループタイルとマルチアクション</li>
             </ul>
           </article>
         </div>
@@ -168,7 +191,6 @@
 
       <section id="release" class="section">
         <h2>リリース</h2>
-        <p class="section__lede">ホスト公開履歴です。Store / dmg 公開後はこちらにも反映します。最新版は一覧の先頭です。</p>
         <div class="surface release-panel" tabindex="0" aria-label="リリース履歴">
           <div id="release-list" class="release-list">
             <p class="muted">読み込み中…</p>
@@ -180,7 +202,7 @@
         <h2>お問い合わせ</h2>
         <p>
           製品に関するご質問、接続やインストールで解決しない事象については、
-          <a href="https://github.com/mmf-app/zdeck-installer/issues">サポート窓口（GitHub Issues）</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSceQ2PxfJasrmUpLG3_myekAr6AOszSwfbcgNIOh0OcuID1Yg/viewform" rel="noopener noreferrer" target="_blank">お問い合わせフォーム</a>
           よりお問い合わせください。
         </p>
       </section>
