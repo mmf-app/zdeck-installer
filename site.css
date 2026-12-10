@@ -489,6 +489,135 @@ main {
   font-size: 0.88rem;
 }
 
+/* Feature intro carousel */
+.feature-carousel {
+  margin: 0 0 1.75rem;
+  outline: none;
+}
+
+.feature-carousel__viewport {
+  position: relative;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: var(--sunken);
+  border: 1px solid var(--line);
+}
+
+.feature-carousel__track {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feature-carousel__slide {
+  margin: 0;
+}
+
+.feature-carousel__slide[hidden] {
+  display: none !important;
+}
+
+.feature-carousel__figure {
+  margin: 0;
+  display: grid;
+  gap: 0;
+}
+
+.feature-carousel__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #111;
+}
+
+.feature-carousel__figure figcaption {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 1.05rem 1.05rem;
+  background: var(--raised);
+  border-top: 1px solid var(--line);
+}
+
+.feature-carousel__plan {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent-soft);
+  text-transform: none;
+}
+
+.feature-carousel__title {
+  font-family: var(--brand);
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.feature-carousel__cap {
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.feature-carousel__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+.feature-carousel__nav {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0;
+}
+
+.feature-carousel__nav:hover {
+  border-color: var(--accent-dim);
+  color: var(--accent-soft);
+}
+
+.feature-carousel__dots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.feature-carousel__dot {
+  appearance: none;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+  border: 0;
+  padding: 0;
+  background: var(--line);
+  cursor: pointer;
+}
+
+.feature-carousel__dot.is-active {
+  background: var(--accent-soft);
+  width: 1.15rem;
+}
+
+.feature-summary {
+  margin-top: 0.25rem;
+}
+
 .price-row {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
