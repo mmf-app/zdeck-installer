@@ -45,7 +45,46 @@ a:hover {
 }
 
 .band--hero {
+  position: relative;
   background: var(--paper);
+}
+
+.lang {
+  position: absolute;
+  top: 1rem;
+  right: clamp(1rem, 4vw, 2.5rem);
+  z-index: 2;
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.lang a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.lang a:hover {
+  color: var(--accent-soft);
+}
+
+.lang a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.lang__sep {
+  opacity: 0.55;
+}
+
+.lang--footer {
+  position: static;
+  top: auto;
+  right: auto;
 }
 
 .brand {
