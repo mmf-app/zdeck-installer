@@ -496,6 +496,13 @@ main {
   overflow: hidden;
   background: var(--sunken);
   border: 1px solid var(--line);
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.feature-carousel__viewport:active {
+  cursor: grabbing;
 }
 
 .feature-carousel__track {
@@ -525,6 +532,8 @@ main {
   aspect-ratio: 16 / 9;
   object-fit: cover;
   background: #111;
+  -webkit-user-drag: none;
+  pointer-events: none;
 }
 
 

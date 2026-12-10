@@ -16,7 +16,7 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="site.css?v=21" />
+    <link rel="stylesheet" href="site.css?v=22" />
   </head>
   <body>
     <div class="band band--hero">
@@ -404,12 +404,15 @@
         var dotsHost = root.querySelector("[data-carousel-dots]");
         var prevBtn = root.querySelector("[data-carousel-prev]");
         var nextBtn = root.querySelector("[data-carousel-next]");
+        var viewport = root.querySelector(".feature-carousel__viewport");
         if (!slides.length || !dotsHost) return;
 
         var index = 0;
         var timer = null;
         var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        var intervalMs = 5500;
+        var intervalMs = 5000;
+        var swipeX = null;
+        var swipeY = null;
 
         function go(to) {
           index = (to + slides.length) % slides.length;
@@ -477,6 +480,70 @@
             restart();
           }
         });
+
+        function onSwipeStart(x, y) {
+          swipeX = x;
+          swipeY = y;
+          if (timer) clearInterval(timer);
+        }
+        function onSwipeEnd(x, y) {
+          if (swipeX == null) return;
+          var dx = x - swipeX;
+          var dy = y - swipeY;
+          swipeX = null;
+          swipeY = null;
+          if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy)) {
+            restart();
+            return;
+          }
+          if (dx < 0) next();
+          else prev();
+          restart();
+        }
+
+        if (viewport) {
+          viewport.addEventListener(
+            "touchstart",
+            function (e) {
+              if (!e.changedTouches.length) return;
+              onSwipeStart(e.changedTouches[0].clientX, e.changedTouches[0].clientY);
+            },
+            { passive: true }
+          );
+          viewport.addEventListener(
+            "touchend",
+            function (e) {
+              if (!e.changedTouches.length) return;
+              onSwipeEnd(e.changedTouches[0].clientX, e.changedTouches[0].clientY);
+            },
+            { passive: true }
+          );
+          viewport.addEventListener(
+            "touchcancel",
+            function () {
+              swipeX = null;
+              swipeY = null;
+              restart();
+            },
+            { passive: true }
+          );
+          // Pointer drag (mouse / pen) for desktop swipe-like scrub
+          viewport.addEventListener("pointerdown", function (e) {
+            if (e.pointerType === "touch") return;
+            if (e.button !== 0) return;
+            onSwipeStart(e.clientX, e.clientY);
+          });
+          viewport.addEventListener("pointerup", function (e) {
+            if (e.pointerType === "touch") return;
+            onSwipeEnd(e.clientX, e.clientY);
+          });
+          viewport.addEventListener("pointercancel", function (e) {
+            if (e.pointerType === "touch") return;
+            swipeX = null;
+            swipeY = null;
+            restart();
+          });
+        }
 
         go(0);
         restart();
