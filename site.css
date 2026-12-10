@@ -13,6 +13,20 @@
   --brand: "Manrope", "Segoe UI", sans-serif;
   --body: "Source Sans 3", "Segoe UI", sans-serif;
   --max: 68rem;
+  --page-pad: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+@media (min-width: 1200px) {
+  :root {
+    /* Grow with the viewport so wide monitors don’t feel empty */
+    --max: min(76rem, 92vw);
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --max: min(84rem, 88vw);
+  }
 }
 
 *,
@@ -52,7 +66,7 @@ a:hover {
 .lang {
   position: absolute;
   top: 1rem;
-  right: clamp(1rem, 4vw, 2.5rem);
+  right: max(var(--page-pad), calc((100vw - var(--max)) / 2 + var(--page-pad)));
   z-index: 2;
   display: flex;
   align-items: baseline;
@@ -107,7 +121,8 @@ a:hover {
   min-height: 100svh;
   max-width: var(--max);
   margin: 0 auto;
-  padding: clamp(2rem, 5vw, 4rem);
+  padding: clamp(2rem, 5vw, 4rem) var(--page-pad);
+  width: 100%;
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   gap: clamp(2rem, 5vw, 4rem);
@@ -218,21 +233,16 @@ a:hover {
 }
 
 main {
-  max-width: none;
-  margin: 0;
-  padding: 0;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--page-pad);
+  width: 100%;
 }
 
 .section {
-  padding: 3.5rem clamp(2rem, 5vw, 4rem);
+  padding: 3.5rem 0;
   border-top: none;
   margin-top: 0;
-}
-
-.section > * {
-  max-width: var(--max);
-  margin-left: auto;
-  margin-right: auto;
 }
 
 #get,
@@ -714,9 +724,10 @@ main {
 }
 
 .footer {
-  max-width: none;
-  margin: 0;
-  padding: 2rem clamp(2rem, 5vw, 4rem) 3rem;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 2rem var(--page-pad) 3rem;
+  width: 100%;
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 1.5rem;
