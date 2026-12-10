@@ -483,15 +483,10 @@ main {
   box-shadow: inset 0 0 0 1px var(--line);
 }
 
-.feature-card__note {
-  margin: 0 0 0.55rem;
-  color: var(--muted);
-  font-size: 0.88rem;
-}
 
 /* Feature intro carousel */
 .feature-carousel {
-  margin: 0 0 1.75rem;
+  margin: 0;
   outline: none;
 }
 
@@ -585,9 +580,6 @@ main {
   width: 1.15rem;
 }
 
-.feature-summary {
-  margin-top: 0.25rem;
-}
 
 .price-row {
   display: grid;
