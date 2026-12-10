@@ -527,14 +527,60 @@ main {
   list-style: none;
   margin: 0;
   padding: 0;
+  display: grid;
 }
 
 .feature-carousel__slide {
+  grid-area: 1 / 1;
   margin: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(0);
+  transition:
+    opacity 0.45s ease,
+    transform 0.45s ease,
+    visibility 0.45s;
+  pointer-events: none;
+  z-index: 0;
 }
 
-.feature-carousel__slide[hidden] {
-  display: none !important;
+.feature-carousel__slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.feature-carousel__slide.is-enter-next {
+  opacity: 0;
+  visibility: visible;
+  transform: translateX(2.5rem);
+  z-index: 2;
+}
+
+.feature-carousel__slide.is-enter-prev {
+  opacity: 0;
+  visibility: visible;
+  transform: translateX(-2.5rem);
+  z-index: 2;
+}
+
+.feature-carousel__slide.is-exit-next {
+  opacity: 0;
+  transform: translateX(-2.5rem);
+  z-index: 1;
+}
+
+.feature-carousel__slide.is-exit-prev {
+  opacity: 0;
+  transform: translateX(2.5rem);
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-carousel__slide {
+    transition: none;
+  }
 }
 
 .feature-carousel__figure {

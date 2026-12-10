@@ -16,7 +16,7 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="site.css?v=25" />
+    <link rel="stylesheet" href="site.css?v=26" />
   </head>
   <body>
     <div class="band band--hero">
@@ -153,7 +153,7 @@
                   />
                 </figure>
               </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Lite" hidden>
+              <li class="feature-carousel__slide" data-slide data-plan="Lite">
                 <figure class="feature-carousel__figure">
                   <img
                     src="features/lp-02.png"
@@ -165,7 +165,7 @@
                   />
                 </figure>
               </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Lite" hidden>
+              <li class="feature-carousel__slide" data-slide data-plan="Lite">
                 <figure class="feature-carousel__figure">
                   <img
                     src="features/lp-03.png"
@@ -177,7 +177,7 @@
                   />
                 </figure>
               </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Lite" hidden>
+              <li class="feature-carousel__slide" data-slide data-plan="Lite">
                 <figure class="feature-carousel__figure">
                   <img
                     src="features/lp-04.png"
@@ -189,7 +189,7 @@
                   />
                 </figure>
               </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Pro" hidden>
+              <li class="feature-carousel__slide" data-slide data-plan="Pro">
                 <figure class="feature-carousel__figure">
                   <img
                     src="features/lp-05.png"
@@ -201,7 +201,7 @@
                   />
                 </figure>
               </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Pro" hidden>
+              <li class="feature-carousel__slide" data-slide data-plan="Pro">
                 <figure class="feature-carousel__figure">
                   <img
                     src="features/lp-06.png"
@@ -213,7 +213,7 @@
                   />
                 </figure>
               </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Pro" hidden>
+              <li class="feature-carousel__slide" data-slide data-plan="Pro">
                 <figure class="feature-carousel__figure">
                   <img
                     src="features/lp-07.png"
@@ -408,25 +408,85 @@
 
         var index = 0;
         var timer = null;
+        var animating = false;
         var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         var intervalMs = 5000;
         var swipeX = null;
         var swipeY = null;
+        var animMs = reduceMotion ? 0 : 480;
 
-        function go(to) {
-          index = (to + slides.length) % slides.length;
-          slides.forEach(function (slide, i) {
-            var on = i === index;
-            slide.classList.toggle("is-active", on);
-            if (on) slide.removeAttribute("hidden");
-            else slide.setAttribute("hidden", "");
-          });
+        slides.forEach(function (slide) {
+          slide.removeAttribute("hidden");
+          slide.setAttribute("aria-hidden", slide.classList.contains("is-active") ? "false" : "true");
+        });
+
+        function clearAnimClasses(slide) {
+          slide.classList.remove(
+            "is-enter",
+            "is-enter-next",
+            "is-enter-prev",
+            "is-exit",
+            "is-exit-next",
+            "is-exit-prev"
+          );
+        }
+
+        function go(to, dir) {
+          var nextIndex = (to + slides.length) % slides.length;
+          if (nextIndex === index) return;
+          if (animating) return;
+
+          var direction = dir;
+          if (!direction) {
+            var forward = (nextIndex - index + slides.length) % slides.length;
+            var backward = (index - nextIndex + slides.length) % slides.length;
+            direction = forward <= backward ? 1 : -1;
+          }
+
+          var fromSlide = slides[index];
+          var toSlide = slides[nextIndex];
+          index = nextIndex;
+
           Array.prototype.forEach.call(dotsHost.children, function (dot, i) {
             var on = i === index;
             dot.classList.toggle("is-active", on);
             dot.setAttribute("aria-selected", on ? "true" : "false");
             dot.tabIndex = on ? 0 : -1;
           });
+
+          if (reduceMotion || animMs === 0) {
+            slides.forEach(function (slide, i) {
+              clearAnimClasses(slide);
+              var on = i === index;
+              slide.classList.toggle("is-active", on);
+              slide.setAttribute("aria-hidden", on ? "false" : "true");
+            });
+            return;
+          }
+
+          animating = true;
+          clearAnimClasses(fromSlide);
+          clearAnimClasses(toSlide);
+
+          fromSlide.classList.add("is-exit", direction > 0 ? "is-exit-next" : "is-exit-prev");
+          fromSlide.classList.remove("is-active");
+          fromSlide.setAttribute("aria-hidden", "true");
+
+          toSlide.classList.add("is-enter", direction > 0 ? "is-enter-next" : "is-enter-prev");
+          // force reflow so enter transition runs
+          void toSlide.offsetWidth;
+          toSlide.classList.add("is-active");
+          toSlide.classList.remove("is-enter", "is-enter-next", "is-enter-prev");
+          toSlide.setAttribute("aria-hidden", "false");
+
+          window.setTimeout(function () {
+            clearAnimClasses(fromSlide);
+            clearAnimClasses(toSlide);
+            slides.forEach(function (slide, i) {
+              if (i !== index) slide.classList.remove("is-active");
+            });
+            animating = false;
+          }, animMs);
         }
 
         slides.forEach(function (_, i) {
@@ -443,10 +503,10 @@
         });
 
         function next() {
-          go(index + 1);
+          go(index + 1, 1);
         }
         function prev() {
-          go(index - 1);
+          go(index - 1, -1);
         }
         function restart() {
           if (reduceMotion) return;
@@ -526,7 +586,6 @@
             },
             { passive: true }
           );
-          // Pointer drag (mouse / pen) for desktop swipe-like scrub
           viewport.addEventListener("pointerdown", function (e) {
             if (e.pointerType === "touch") return;
             if (e.button !== 0) return;
@@ -545,6 +604,13 @@
         }
 
         go(0);
+        // go(0) no-ops when already 0; sync dots once
+        Array.prototype.forEach.call(dotsHost.children, function (dot, i) {
+          var on = i === 0;
+          dot.classList.toggle("is-active", on);
+          dot.setAttribute("aria-selected", on ? "true" : "false");
+          dot.tabIndex = on ? 0 : -1;
+        });
         restart();
       })();
     </script>
