@@ -8,20 +8,19 @@ PC client for the mobile app **zdeck**.
 
 ### Download
 
-| Target | File |
-|--------|------|
-| ZBrush 2026 / Windows | [`zdeck-python-win-setup.exe`](../../releases/latest/download/zdeck-python-win-setup.exe) |
-| ZBrush 2022–2025 / Windows | [`zdeck-zscript-win-setup.exe`](../../releases/latest/download/zdeck-zscript-win-setup.exe) |
+| Target | Get it |
+|--------|--------|
+| Windows | Coming soon (Microsoft Store — single app) |
+| macOS | Coming soon (dmg — single app) |
 
-macOS: coming soon.
+You do not pick a file per ZBrush version. One client detects and connects.
 
-### Install
+### Install (after release)
 
-1. Download the exe that matches your ZBrush  
-2. Run it (SmartScreen → **More info** → **Run anyway**)  
-3. Follow the wizard  
-4. If ZBrush was open, quit and reopen it  
-5. **2022–2025 (ZScript) only:** Zplugin → **Start zdeck** once  
+1. Use the download / store link for your OS  
+2. Follow the on-screen setup  
+3. If ZBrush was open, quit and reopen it  
+4. **2022–2025 (ZScript) only:** Zplugin → **Start zdeck** once  
 
 ### Connect
 

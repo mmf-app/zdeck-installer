@@ -8,20 +8,19 @@
 
 ### ダウンロード
 
-| 対象 | ファイル |
-|------|---------|
-| ZBrush 2026 / Windows | [`zdeck-python-win-setup.exe`](../../releases/latest/download/zdeck-python-win-setup.exe) |
-| ZBrush 2022–2025 / Windows | [`zdeck-zscript-win-setup.exe`](../../releases/latest/download/zdeck-zscript-win-setup.exe) |
+| 対象 | 入手 |
+|------|------|
+| Windows | 準備中（Microsoft Store 公開予定・1本） |
+| macOS | 準備中（dmg 公開予定・1本） |
 
-macOS 版は準備中。
+ZBrush の版ごとにファイルを分ける必要はありません。クライアントが検出して接続します。
 
-### インストール
+### インストール（公開後）
 
-1. 上表から自分の ZBrush に合う exe をダウンロード  
-2. 実行（SmartScreen →「詳細情報」→「実行」）  
-3. 画面の案内に従う  
-4. ZBrush が開いていたら一度終了して開き直す  
-5. **2022–2025（ZScript）のみ:** Zplugin → **Start zdeck** を一度押す  
+1. 上表から OS に合う入手先へ進む  
+2. 案内に従ってインストールする  
+3. ZBrush が開いていたら一度終了して開き直す  
+4. **2022–2025（ZScript）のみ:** Zplugin → **Start zdeck** を一度押す  
 
 ### 接続
 

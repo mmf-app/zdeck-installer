@@ -1,26 +1,11 @@
 {
   "name": "zdeck",
   "version": "0.1.0",
-  "releasedAt": "2026-10-04T07:29:47Z",
+  "releasedAt": "2026-12-10T12:11:54Z",
   "app": {
     "version": "0.1.0",
     "ios": "0.1.0",
     "android": "0.1.0"
   },
-  "packages": [
-    {
-      "id": "python-win",
-      "file": "zdeck-python-win-setup.exe",
-      "target": "ZBrush 2026 / Windows",
-      "sha256": "a7093c83304873b11f1e9e576529cb602555ba86966228646668ee5ed5ba3598",
-      "bytes": 11062847
-    },
-    {
-      "id": "zscript-win",
-      "file": "zdeck-zscript-win-setup.exe",
-      "target": "ZBrush 2022\u20132025 / Windows",
-      "sha256": "1247e3499dbb9b09ca9918df4a68632750e109688b570a7249c7e006cb20f428",
-      "bytes": 11061257
-    }
-  ]
+  "packages": []
 }
