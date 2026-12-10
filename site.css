@@ -91,7 +91,7 @@ a:hover {
 .hero-bg__track {
   display: flex;
   width: max-content;
-  gap: 1.1rem;
+  gap: 0;
   animation: hero-marquee 55s linear infinite;
   will-change: transform;
 }
@@ -101,6 +101,7 @@ a:hover {
   flex-shrink: 0;
   gap: 1.1rem;
   align-items: center;
+  padding-right: 1.1rem;
 }
 
 @keyframes hero-marquee {
