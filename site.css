@@ -239,7 +239,7 @@ a:hover {
   min-height: 0;
   max-width: min(96rem, 94vw);
   margin: 0 auto;
-  padding: clamp(3.25rem, 5vh, 4rem) var(--page-pad) clamp(1rem, 2vh, 1.5rem);
+  padding: clamp(9.75rem, 15vh, 12rem) var(--page-pad) clamp(1rem, 2vh, 1.5rem);
   width: 100%;
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(15rem, 0.95fr);
@@ -1341,7 +1341,7 @@ main {
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;
-    padding-top: 2.75rem;
+    padding-top: 8.25rem;
     padding-bottom: 0.75rem;
   }
 
