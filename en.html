@@ -203,20 +203,29 @@
           Use the mobile app and PC client on the same Wi-Fi network.
         </p>
         <div class="sys-overview">
-          <div class="sys-overview__flow" role="img" aria-label="Phone or tablet and PC connected through the same Wi-Fi network">
+          <div class="sys-overview__flow" role="img" aria-label="Install the mobile app and PC client on each device, then connect over the same LAN">
             <div class="sys-node">
               
               <div class="sys-node__media sys-node__media--mobile" aria-hidden="true">
+                <div class="sys-install-hint sys-install-hint--mobile">
+                  <span class="sys-install-hint__icon" title="">z</span>
+                  <span class="sys-install-hint__arrow" aria-hidden="true">↓</span>
+                  <span class="sys-install-hint__label">Mobile app</span>
+                </div>
                 <div class="device-stack device-stack--get">
                   <div class="device device--ipad">
                     <div class="device__bezel device__bezel--landscape">
                       <img class="device__screen-img" src="hero/ipad.png?v=33" alt="" width="1024" height="711" decoding="async" loading="lazy" />
                     </div>
                   </div>
+                  <div class="device device--iphone">
+                    <div class="device__bezel device__bezel--phone">
+                      <img class="device__screen-img" src="hero/iphone.png?v=33" alt="" width="472" height="1024" decoding="async" loading="lazy" />
+                    </div>
+                  </div>
                 </div>
               </div>
-
-              <p class="sys-node__label">Phone / tablet</p>
+<p class="sys-node__label">Phone / tablet</p>
               <p class="sys-node__os">iOS / Android</p>
               <p class="sys-node__install is-plain">Mobile app</p>
             </div>
@@ -240,6 +249,11 @@
             <div class="sys-node">
               
               <div class="sys-node__media sys-node__media--pc" aria-hidden="true">
+                <div class="sys-install-hint sys-install-hint--pc">
+                  <span class="sys-install-hint__icon sys-install-hint__icon--pc" title="">z</span>
+                  <span class="sys-install-hint__arrow" aria-hidden="true">↓</span>
+                  <span class="sys-install-hint__label">PC client</span>
+                </div>
                 <div class="device device--pc">
                   <div class="device__bezel device__bezel--pc">
                     <img class="device__screen-img" src="shots/desktop3-display1.png" alt="" width="1600" height="1000" decoding="async" loading="lazy" />
@@ -247,8 +261,7 @@
                   <span class="device__pc-chin" aria-hidden="true"></span>
                 </div>
               </div>
-
-              <p class="sys-node__label">PC</p>
+<p class="sys-node__label">PC</p>
               <p class="sys-node__os">Windows / macOS</p>
               <p class="sys-node__install is-plain">PC client</p>
             </div>
@@ -259,6 +272,8 @@
             <li>Android <span class="sys-combos__x" aria-hidden="true">×</span> Windows</li>
             <li>Android <span class="sys-combos__x" aria-hidden="true">×</span> macOS</li>
           </ul>
+
+          <p class="sys-overview__note">You need to install <strong>both</strong> the mobile app and the PC client.</p>
         </div>
         <p class="section__lede section__lede--strong get-need-both">
           You need both the <strong>mobile app</strong> and the <strong>PC client</strong>.
