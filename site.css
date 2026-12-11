@@ -255,7 +255,7 @@ a:hover {
   letter-spacing: -0.015em;
   line-height: 1.35;
   margin: 0 0 0.85rem;
-  max-width: min(16rem, 100%);
+  max-width: min(20rem, 100%);
   word-break: keep-all;
   line-break: strict;
   overflow-wrap: normal;
@@ -1398,37 +1398,31 @@ main {
 }
 
 .compare-feature__name {
-  display: block;
   font-weight: 700;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 .compare-feature__note {
-  margin: 0.45rem 0 0;
+  display: inline;
+  margin: 0;
   padding: 0;
-  list-style: none;
   font-size: 0.84rem;
   font-weight: 500;
-  line-height: 1.55;
+  line-height: 1.45;
   color: #c0c0c0;
+  white-space: nowrap;
 }
 
-.compare-feature__note li {
-  margin: 0.15rem 0;
-}
-
-.compare-feature__note li::before {
-  content: "· ";
+.compare-feature__name + .compare-feature__note::before {
+  content: " — ";
   color: #6e6e6e;
 }
 
-p.compare-feature__note {
-  max-width: 18rem;
-}
-
 .compare-row--tile th {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  white-space: nowrap;
 }
 
 .compare-table tbody tr.compare-row--tiles-start th,
