@@ -264,7 +264,7 @@ a:hover {
 
 .lede {
   margin: 0 0 1.6rem;
-  max-width: min(22rem, 100%);
+  max-width: min(24rem, 100%);
   font-size: clamp(1.05rem, 1.4vw, 1.2rem);
   line-height: 1.7;
   color: var(--muted);
@@ -272,6 +272,10 @@ a:hover {
   line-break: strict;
   overflow-wrap: normal;
   animation: rise 0.8s ease 0.16s both;
+}
+
+.nobr {
+  white-space: nowrap;
 }
 
 .cta {
