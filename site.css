@@ -434,20 +434,27 @@ main {
 .section__lede {
   color: var(--muted);
   margin: 0 0 1.25rem;
-  max-width: 46ch;
+  max-width: min(42rem, 100%);
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
 }
 
 .section__lede--strong {
-  max-width: none;
+  max-width: min(42rem, 100%);
   color: var(--ink);
   font-size: 1.08rem;
   font-weight: 600;
 }
 
-/* System overview diagram (inside #get) */
+/* System overview diagram (inside #get) — outline, not filled panel */
 .sys-overview {
   margin: 0.25rem 0 1.35rem;
   padding: 1.15rem 1.1rem 1rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  border: 1px dashed var(--line);
 }
 
 .get-need-both {
@@ -618,21 +625,39 @@ main {
   font-weight: 500;
 }
 
-/* Connect steps — 3-up on desktop to fill width */
+/* Connect steps — cards with flow arrows */
 .connect-steps {
   list-style: none;
   margin: 1rem 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem 1.25rem;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 0.65rem 0.55rem;
+  align-items: stretch;
 }
 
 .connect-step {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 0.55rem 0.75rem;
-  align-items: start;
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+  align-content: start;
+  padding: 1rem 1rem 1.05rem;
+}
+
+.connect-steps__arrow {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 0;
+  color: var(--accent-soft);
+  font-size: 1.35rem;
+  line-height: 1;
+  align-self: center;
+}
+
+.connect-steps__arrow span {
+  display: block;
+  transform: translateY(-0.1rem);
 }
 
 .connect-step__icon {
@@ -654,12 +679,11 @@ main {
 
 .connect-step__body {
   min-width: 0;
-  padding-top: 0.05rem;
 }
 
 .connect-step__num {
   display: block;
-  margin: 0 0 0.1rem;
+  margin: 0 0 0.2rem;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -668,7 +692,7 @@ main {
 }
 
 .connect-step__title {
-  margin: 0 0 0.15rem;
+  margin: 0 0 0.35rem;
   font-family: var(--brand);
   font-size: 1.05rem;
   font-weight: 700;
@@ -678,8 +702,8 @@ main {
 .connect-step__text {
   margin: 0;
   color: var(--muted);
-  font-size: 0.95rem;
-  line-height: 1.45;
+  font-size: 0.92rem;
+  line-height: 1.5;
 }
 
 .os-strip {
@@ -915,10 +939,85 @@ main {
 }
 
 
-/* Feature intro carousel */
+/* Compact carousel under hero background */
+.hero-showcase {
+  position: relative;
+  z-index: 2;
+  max-width: min(42rem, 92vw);
+  margin: -0.5rem auto 0;
+  padding: 0 var(--page-pad) clamp(1.75rem, 4vh, 2.75rem);
+}
+
 .feature-carousel {
   margin: 0;
   outline: none;
+}
+
+.feature-carousel--compact .feature-carousel__viewport {
+  border-radius: 0.9rem;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.08);
+  background: rgba(20, 20, 20, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.feature-carousel--compact .feature-carousel__controls {
+  margin-top: 0.65rem;
+}
+
+.feature-carousel--compact .feature-carousel__nav {
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.15rem;
+  background: rgba(36, 36, 36, 0.9);
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.feature-list__group {
+  padding: 1.1rem 1.15rem 1.15rem;
+  border-radius: 0.75rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+}
+
+.feature-list__plan {
+  margin: 0 0 0.65rem;
+  font-family: var(--brand);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-soft);
+}
+
+.feature-list__group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.feature-list__group li {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.feature-list__group strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.98rem;
+  margin-bottom: 0.15rem;
 }
 
 .feature-carousel__viewport {
@@ -1299,7 +1398,21 @@ main {
 
   .connect-steps {
     grid-template-columns: 1fr;
-    gap: 0.85rem;
+    gap: 0.75rem;
+  }
+
+  .connect-steps__arrow {
+    transform: rotate(90deg);
+    padding: 0.15rem 0;
+  }
+
+  .feature-list {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-showcase {
+    max-width: min(36rem, 94vw);
+    margin-top: 0.25rem;
   }
 }
 

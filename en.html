@@ -88,6 +88,112 @@
         </div>
       </div>
     </header>
+      <div class="hero-showcase">
+        <div
+          class="feature-carousel feature-carousel--compact"
+          data-feature-carousel
+          aria-roledescription="carousel"
+          aria-label="Feature highlights"
+        >
+          <div class="feature-carousel__viewport">
+            <ul class="feature-carousel__track" data-carousel-track>
+              <li class="feature-carousel__slide is-active" data-slide data-plan="Shared">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-01.png"
+                    alt="Shared: Your own ZBrush deck on iPad and iPhone"
+                    width="1600"
+                    height="900"
+                    loading="eager"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+              <li class="feature-carousel__slide" data-slide data-plan="Lite">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-02.png"
+                    alt="Lite: Freely sized grids beyond Free limits"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+              <li class="feature-carousel__slide" data-slide data-plan="Lite">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-03.png"
+                    alt="Lite: Sliders for continuous values like Draw Size"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+              <li class="feature-carousel__slide" data-slide data-plan="Lite">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-04.png"
+                    alt="Lite: Composite tiles such as Persp and Floor"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+              <li class="feature-carousel__slide" data-slide data-plan="Pro">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-05.png"
+                    alt="Pro: Switch sheets by workflow"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+              <li class="feature-carousel__slide" data-slide data-plan="Pro">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-06.png"
+                    alt="Pro: Group tiles to open a set of brushes"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+              <li class="feature-carousel__slide" data-slide data-plan="Pro">
+                <figure class="feature-carousel__figure">
+                  <img
+                    src="features/lp-07.png"
+                    alt="Pro: Multi-action runs several steps in sequence"
+                    width="1600"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </li>
+            </ul>
+          </div>
+          <div class="feature-carousel__controls">
+            <button type="button" class="feature-carousel__nav" data-carousel-prev aria-label="Previous slide">
+              ‹
+            </button>
+            <div class="feature-carousel__dots" data-carousel-dots role="tablist" aria-label="Slide picker"></div>
+            <button type="button" class="feature-carousel__nav" data-carousel-next aria-label="Next slide">
+              ›
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
 
     <main>
@@ -96,7 +202,7 @@
         <p class="section__lede">
           Use the mobile app and PC client on the same Wi-Fi network.
         </p>
-        <div class="surface sys-overview">
+        <div class="sys-overview">
           <div class="sys-overview__flow" role="img" aria-label="Phone or tablet and PC connected through the same Wi-Fi network">
             <div class="sys-node">
               <div class="sys-node__icon" aria-hidden="true">
@@ -233,7 +339,7 @@
         <h2>Connect in 3 steps</h2>
         <p class="section__lede">Turn your phone or tablet into a ZBrush controller.</p>
         <ol class="connect-steps">
-          <li class="connect-step">
+          <li class="connect-step surface">
             <div class="connect-step__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="7" y="2.5" width="10" height="16" rx="2" />
@@ -248,7 +354,8 @@
               <p class="connect-step__text">Install the mobile app on your phone or tablet, and the PC client on your computer.</p>
             </div>
           </li>
-          <li class="connect-step">
+          <li class="connect-steps__arrow" aria-hidden="true"><span>▸</span></li>
+          <li class="connect-step surface">
             <div class="connect-step__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M4.5 10.5c4.2-4.2 10.8-4.2 15 0" />
@@ -263,7 +370,8 @@
               <p class="connect-step__text">Connect your phone or tablet and your PC to the same Wi-Fi network.</p>
             </div>
           </li>
-          <li class="connect-step">
+          <li class="connect-steps__arrow" aria-hidden="true"><span>▸</span></li>
+          <li class="connect-step surface">
             <div class="connect-step__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2.5" y="4" width="19" height="12.5" rx="2" />
@@ -290,109 +398,30 @@
 
       <section id="features" class="section">
         <h2>Features</h2>
-        <div
-          class="feature-carousel"
-          data-feature-carousel
-          aria-roledescription="carousel"
-          aria-label="Feature highlights"
-        >
-          <div class="feature-carousel__viewport">
-            <ul class="feature-carousel__track" data-carousel-track>
-              <li class="feature-carousel__slide is-active" data-slide data-plan="Shared">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-01.png"
-                    alt="Shared: Your own ZBrush deck on iPad and iPhone"
-                    width="1600"
-                    height="900"
-                    loading="eager"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Lite">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-02.png"
-                    alt="Lite: Freely sized grids beyond Free limits"
-                    width="1600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Lite">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-03.png"
-                    alt="Lite: Sliders for continuous values like Draw Size"
-                    width="1600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Lite">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-04.png"
-                    alt="Lite: Composite tiles such as Persp and Floor"
-                    width="1600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Pro">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-05.png"
-                    alt="Pro: Switch sheets by workflow"
-                    width="1600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Pro">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-06.png"
-                    alt="Pro: Group tiles to open a set of brushes"
-                    width="1600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
-              <li class="feature-carousel__slide" data-slide data-plan="Pro">
-                <figure class="feature-carousel__figure">
-                  <img
-                    src="features/lp-07.png"
-                    alt="Pro: Multi-action runs several steps in sequence"
-                    width="1600"
-                    height="900"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
-              </li>
+        <p class="section__lede">See what you can do in each plan, in plain language.</p>
+        <div class="feature-list">
+          <article class="feature-list__group">
+            <h3 class="feature-list__plan">Common</h3>
+            <ul>
+              <li><strong>Your own ZBrush deck</strong> — Hand controls that connect to ZBrush on your PC</li>
             </ul>
-          </div>
-          <div class="feature-carousel__controls">
-            <button type="button" class="feature-carousel__nav" data-carousel-prev aria-label="Previous slide">
-              ‹
-            </button>
-            <div class="feature-carousel__dots" data-carousel-dots role="tablist" aria-label="Slide picker"></div>
-            <button type="button" class="feature-carousel__nav" data-carousel-next aria-label="Next slide">
-              ›
-            </button>
-          </div>
+          </article>
+          <article class="feature-list__group">
+            <h3 class="feature-list__plan">Lite</h3>
+            <ul>
+              <li><strong>Free grid and sheet count</strong> — Arrange frequent commands at your preferred density</li>
+              <li><strong>Adjust size with a finger</strong> — Sliders map to Draw Size and more</li>
+              <li><strong>One-tap status toggles</strong> — Switch Persp, Floor, and more without digging menus</li>
+            </ul>
+          </article>
+          <article class="feature-list__group">
+            <h3 class="feature-list__plan">Pro</h3>
+            <ul>
+              <li><strong>Switch sheets by task</strong> — Up to 50 sheets for Sculpt, Brush, and more</li>
+              <li><strong>Group brushes together</strong> — Pick from a group to switch the ZBrush brush</li>
+              <li><strong>Multi-action in one tap</strong> — Run frequent sequences together</li>
+            </ul>
+          </article>
         </div>
       </section>
 
