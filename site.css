@@ -79,7 +79,10 @@ a:hover {
 
 .hero-bg {
   position: absolute;
-  inset: -2% -3%;
+  inset: -2% 0;
+  left: 0;
+  right: 0;
+  width: 100%;
   z-index: 0;
   display: grid;
   align-items: center;
@@ -104,6 +107,7 @@ a:hover {
   justify-content: center;
   gap: 0.7rem;
   padding-right: 0.7rem;
+  min-width: 100vw;
   min-height: 104%;
 }
 
