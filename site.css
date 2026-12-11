@@ -158,7 +158,7 @@ a:hover {
 
 .lang {
   position: absolute;
-  top: 1rem;
+  top: 0.75rem;
   right: max(var(--page-pad), calc((100vw - var(--max)) / 2 + var(--page-pad)));
   z-index: 3;
   display: inline-flex;
@@ -236,14 +236,14 @@ a:hover {
 .hero {
   position: relative;
   z-index: 2;
-  min-height: 100svh;
+  min-height: 0;
   max-width: min(96rem, 94vw);
   margin: 0 auto;
-  padding: clamp(4rem, 8vh, 6rem) var(--page-pad);
+  padding: clamp(3.25rem, 5vh, 4rem) var(--page-pad) clamp(1rem, 2vh, 1.5rem);
   width: 100%;
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(15rem, 0.95fr);
-  gap: clamp(1.75rem, 4vw, 3.5rem);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
   align-items: center;
   justify-content: space-between;
 }
@@ -946,8 +946,8 @@ main {
   position: relative;
   z-index: 2;
   max-width: min(42rem, 92vw);
-  margin: -0.5rem auto 0;
-  padding: 0 var(--page-pad) clamp(1.75rem, 4vh, 2.75rem);
+  margin: 0 auto;
+  padding: 0 var(--page-pad) clamp(1.25rem, 3vh, 2rem);
 }
 
 .feature-carousel {
@@ -1341,8 +1341,8 @@ main {
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;
-    padding-top: 3rem;
-    padding-bottom: 2rem;
+    padding-top: 2.75rem;
+    padding-bottom: 0.75rem;
   }
 
   .hero__visual {
@@ -1414,7 +1414,7 @@ main {
 
   .hero-showcase {
     max-width: min(36rem, 94vw);
-    margin-top: 0.25rem;
+    margin-top: 0;
   }
 }
 
