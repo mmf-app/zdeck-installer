@@ -1305,11 +1305,14 @@ main {
 
 /* Plan feature matrix — common SaaS comparison pattern */
 .compare-heading {
-  margin: 2rem 0 0.85rem;
+  margin: 2.5rem 0 0;
+  padding: 1.15rem 0 0.95rem;
   font-family: var(--brand);
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-weight: 700;
   letter-spacing: -0.01em;
+  color: var(--ink);
+  border-top: 1px solid var(--line);
 }
 
 .compare-wrap {
@@ -1318,6 +1321,7 @@ main {
   border: 1px solid var(--line);
   border-radius: 0.55rem;
   background: var(--panel);
+  margin-top: 0.15rem;
 }
 
 .compare-table {
@@ -1384,13 +1388,13 @@ main {
 }
 
 .compare-feature__note {
-  margin: 0.4rem 0 0;
+  margin: 0.45rem 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   font-weight: 500;
-  line-height: 1.45;
-  color: var(--muted);
+  line-height: 1.55;
+  color: #c0c0c0;
 }
 
 .compare-feature__note li {

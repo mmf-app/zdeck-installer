@@ -65,13 +65,13 @@ comparison:
       note:
         type: examples
         ja:
-          - Divide / Smooth / Clay
-          - Draw Size スライダー
-          - Persp / Floor など状態切替
+          - ブラシ切替（Clay / Smooth / Move / …）
+          - 連続値スライダー（Draw Size / …）
+          - 状態切替（Persp / Floor / …）
         en:
-          - Divide / Smooth / Clay
-          - Draw Size slider
-          - Persp / Floor and other toggles
+          - Brush switch (Clay / Smooth / Move / …)
+          - Continuous slider (Draw Size / …)
+          - Status toggle (Persp / Floor / …)
       free: { ja: 一部制限, en: Limited }
       lite: yes
       pro: yes
