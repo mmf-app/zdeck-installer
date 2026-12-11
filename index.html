@@ -69,20 +69,6 @@
           <span class="nobr">スマホ・タブレット</span>をそのまま左手デバイスに。<br />ユーザフレンドリーで直感的な操作が楽しめます。
         </p>
       </div>
-      <div class="hero__devices" aria-hidden="true">
-        <div class="device-stack device-stack--hero">
-          <div class="device device--ipad">
-            <div class="device__bezel device__bezel--landscape">
-              <img class="device__screen-img" src="hero/ipad.png?v=33" alt="" width="1024" height="711" decoding="async" />
-            </div>
-          </div>
-          <div class="device device--iphone">
-            <div class="device__bezel device__bezel--phone">
-              <img class="device__screen-img" src="hero/iphone.png?v=33" alt="" width="472" height="1024" decoding="async" />
-            </div>
-          </div>
-        </div>
-      </div>
       <div class="hero__visual">
         <div class="hero-stage">
           <div class="hero-stage__glow" aria-hidden="true"></div>
@@ -283,6 +269,21 @@
         <div class="pair">
           <article class="surface pair-panel" id="app">
             <h3>モバイルアプリ</h3>
+            <div class="pair-panel__shot pair-panel__shot--mobile" aria-hidden="true">
+              <div class="device-stack device-stack--get">
+                <div class="device device--ipad">
+                  <div class="device__bezel device__bezel--landscape">
+                    <img class="device__screen-img" src="hero/ipad.png?v=33" alt="" width="1024" height="711" decoding="async" loading="lazy" />
+                  </div>
+                </div>
+                <div class="device device--iphone">
+                  <div class="device__bezel device__bezel--phone">
+                    <img class="device__screen-img" src="hero/iphone.png?v=33" alt="" width="472" height="1024" decoding="async" loading="lazy" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <p class="pair-panel__lede">iPad / Android 向け。各ストアから入手できます（公開準備中）。</p>
             <div class="store-row store-row--stack">
               <a
@@ -324,6 +325,10 @@
 
           <article class="surface pair-panel" id="pc">
             <h3>PC クライアント</h3>
+            <div class="pair-panel__shot pair-panel__shot--pc" aria-hidden="true">
+              <img src="shots/desktop3-display1.png" alt="" width="1600" height="1000" decoding="async" loading="lazy" />
+            </div>
+
             <p class="pair-panel__lede">
               ZBrushとモバイル端末を接続するため、以下をPCにインストールして起動してください。
             </p>
