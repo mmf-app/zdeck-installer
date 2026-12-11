@@ -1377,6 +1377,45 @@ main {
   color: #6e6e6e;
 }
 
+.compare-feature__name {
+  display: block;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.compare-feature__note {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.compare-feature__note li {
+  margin: 0.15rem 0;
+}
+
+.compare-feature__note li::before {
+  content: "· ";
+  color: #6e6e6e;
+}
+
+p.compare-feature__note {
+  max-width: 18rem;
+}
+
+.compare-row--tile th {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.compare-table tbody tr.compare-row--tiles-start th,
+.compare-table tbody tr.compare-row--tiles-start td {
+  border-top: 1px solid var(--line);
+}
+
 .price {
   margin: 0 0 0.55rem !important;
   color: var(--ink) !important;

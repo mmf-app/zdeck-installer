@@ -404,8 +404,8 @@
       </section>
 
       <section id="pricing" class="section">
+
         <h2>プラン一覧</h2>
-        
         <div class="price-row">
           <article class="surface price-card">
             <h3>Free</h3>
@@ -423,7 +423,6 @@
             <p class="price-card__note">シート・グループ・マクロまで</p>
           </article>
         </div>
-
         <h3 class="compare-heading">機能対応表</h3>
         <div class="compare-wrap" role="region" aria-label="プラン別の機能対応表" tabindex="0">
           <table class="compare-table">
@@ -443,31 +442,44 @@
                 <td>無期限</td>
               </tr>
               <tr>
-                <th scope="row">基本操作タイル</th>
+                <th scope="row">タイル数</th>
+                <td>制限あり</td>
+                <td>無制限</td>
+                <td>無制限</td>
+              </tr>
+              <tr>
+                <th scope="row">シート数</th>
+                <td>制限あり</td>
+                <td>制限あり</td>
+                <td>無制限</td>
+              </tr>
+              <tr class="compare-row--tile compare-row--tiles-start">
+                <th scope="row">
+                  <span class="compare-feature__name">基本操作タイル</span>
+                  <ul class="compare-feature__note">
+                    <li>Divide / Smooth / Clay</li>
+                    <li>Draw Size スライダー</li>
+                    <li>Persp / Floor など状態切替</li>
+                  </ul>
+                </th>
                 <td>一部制限</td>
                 <td><span class="compare-yes" aria-label="対応">○</span></td>
                 <td><span class="compare-yes" aria-label="対応">○</span></td>
               </tr>
-              <tr>
-                <th scope="row">タイル数制限なし</th>
-                <td><span class="compare-no" aria-label="非対応">—</span></td>
-                <td><span class="compare-yes" aria-label="対応">○</span></td>
-                <td><span class="compare-yes" aria-label="対応">○</span></td>
-              </tr>
-              <tr>
-                <th scope="row">シート数制限なし</th>
+              <tr class="compare-row--tile">
+                <th scope="row">
+                  <span class="compare-feature__name">グループタイル</span>
+                  <p class="compare-feature__note">ブラシなどをグループにまとめ、一覧から選んで切り替える</p>
+                </th>
                 <td><span class="compare-no" aria-label="非対応">—</span></td>
                 <td><span class="compare-no" aria-label="非対応">—</span></td>
                 <td><span class="compare-yes" aria-label="対応">○</span></td>
               </tr>
-              <tr>
-                <th scope="row">グループタイル</th>
-                <td><span class="compare-no" aria-label="非対応">—</span></td>
-                <td><span class="compare-no" aria-label="非対応">—</span></td>
-                <td><span class="compare-yes" aria-label="対応">○</span></td>
-              </tr>
-              <tr>
-                <th scope="row">マルチアクション</th>
+              <tr class="compare-row--tile">
+                <th scope="row">
+                  <span class="compare-feature__name">マルチアクション</span>
+                  <p class="compare-feature__note">よく使う手順を1タップでまとめて実行する</p>
+                </th>
                 <td><span class="compare-no" aria-label="非対応">—</span></td>
                 <td><span class="compare-no" aria-label="非対応">—</span></td>
                 <td><span class="compare-yes" aria-label="対応">○</span></td>

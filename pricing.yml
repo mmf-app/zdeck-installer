@@ -48,32 +48,50 @@ comparison:
       lite: { ja: 無期限, en: Unlimited }
       pro: { ja: 無期限, en: Unlimited }
     - feature:
+        ja: タイル数
+        en: Tile count
+      free: { ja: 制限あり, en: Limited }
+      lite: { ja: 無制限, en: Unlimited }
+      pro: { ja: 無制限, en: Unlimited }
+    - feature:
+        ja: シート数
+        en: Sheet count
+      free: { ja: 制限あり, en: Limited }
+      lite: { ja: 制限あり, en: Limited }
+      pro: { ja: 無制限, en: Unlimited }
+    - feature:
         ja: 基本操作タイル
         en: Basic operation tiles
+      note:
+        type: examples
+        ja:
+          - Divide / Smooth / Clay
+          - Draw Size スライダー
+          - Persp / Floor など状態切替
+        en:
+          - Divide / Smooth / Clay
+          - Draw Size slider
+          - Persp / Floor and other toggles
       free: { ja: 一部制限, en: Limited }
       lite: yes
       pro: yes
     - feature:
-        ja: タイル数制限なし
-        en: Unlimited tiles
-      free: no
-      lite: yes
-      pro: yes
-    - feature:
-        ja: シート数制限なし
-        en: Unlimited sheets
-      free: no
-      lite: no
-      pro: yes
-    - feature:
         ja: グループタイル
         en: Group tiles
+      note:
+        type: capability
+        ja: ブラシなどをグループにまとめ、一覧から選んで切り替える
+        en: Bundle brushes and similar items, then switch from a list
       free: no
       lite: no
       pro: yes
     - feature:
         ja: マルチアクション
         en: Multi-action
+      note:
+        type: capability
+        ja: よく使う手順を1タップでまとめて実行する
+        en: Run a frequent sequence in one tap
       free: no
       lite: no
       pro: yes
