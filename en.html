@@ -169,15 +169,25 @@
                 </figure>
               </li>
             </ul>
-          </div>
-          <div class="feature-carousel__controls">
-            <button type="button" class="feature-carousel__nav" data-carousel-prev aria-label="Previous slide">
+            <button
+              type="button"
+              class="feature-carousel__nav feature-carousel__nav--prev"
+              data-carousel-prev
+              aria-label="Previous slide"
+            >
               ‹
             </button>
-            <div class="feature-carousel__dots" data-carousel-dots role="tablist" aria-label="Slide picker"></div>
-            <button type="button" class="feature-carousel__nav" data-carousel-next aria-label="Next slide">
+            <button
+              type="button"
+              class="feature-carousel__nav feature-carousel__nav--next"
+              data-carousel-next
+              aria-label="Next slide"
+            >
               ›
             </button>
+          </div>
+          <div class="feature-carousel__controls">
+            <div class="feature-carousel__dots" data-carousel-dots role="tablist" aria-label="Slide picker"></div>
           </div>
         </div>
           </div>
@@ -783,6 +793,7 @@
             "touchstart",
             function (e) {
               if (!e.changedTouches.length) return;
+              if (e.target.closest && e.target.closest(".feature-carousel__nav")) return;
               onSwipeStart(e.changedTouches[0].clientX, e.changedTouches[0].clientY);
             },
             { passive: true }
@@ -807,6 +818,7 @@
           viewport.addEventListener("pointerdown", function (e) {
             if (e.pointerType === "touch") return;
             if (e.button !== 0) return;
+            if (e.target.closest && e.target.closest(".feature-carousel__nav")) return;
             onSwipeStart(e.clientX, e.clientY);
           });
           viewport.addEventListener("pointerup", function (e) {
