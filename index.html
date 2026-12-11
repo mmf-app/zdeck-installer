@@ -214,14 +214,22 @@
         <div class="sys-overview">
           <div class="sys-overview__flow" role="img" aria-label="スマホ・タブレットとPCが同じWi-Fiを介して接続する構成">
             <div class="sys-node">
-              <div class="sys-node__icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="8" y="6" width="22" height="30" rx="3" />
-                  <path d="M17 32h4" />
-                  <rect x="28" y="14" width="12" height="22" rx="2.5" />
-                  <path d="M32.5 32.5h3" />
-                </svg>
+              
+              <div class="sys-node__media sys-node__media--mobile" aria-hidden="true">
+                <div class="device-stack device-stack--get">
+                  <div class="device device--ipad">
+                    <div class="device__bezel device__bezel--landscape">
+                      <img class="device__screen-img" src="hero/ipad.png?v=33" alt="" width="1024" height="711" decoding="async" loading="lazy" />
+                    </div>
+                  </div>
+                  <div class="device device--iphone">
+                    <div class="device__bezel device__bezel--phone">
+                      <img class="device__screen-img" src="hero/iphone.png?v=33" alt="" width="472" height="1024" decoding="async" loading="lazy" />
+                    </div>
+                  </div>
+                </div>
               </div>
+
               <p class="sys-node__label">スマホ / タブレット</p>
               <p class="sys-node__os">iOS / Android</p>
               <p class="sys-node__install is-plain">モバイルアプリ</p>
@@ -244,13 +252,11 @@
             </div>
 
             <div class="sys-node">
-              <div class="sys-node__icon" aria-hidden="true">
-                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="6" y="10" width="36" height="22" rx="2.5" />
-                  <path d="M18 38h12" />
-                  <path d="M24 32v6" />
-                </svg>
+              
+              <div class="sys-node__media sys-node__media--pc" aria-hidden="true">
+                <img src="shots/desktop3-display1.png" alt="" width="1600" height="1000" decoding="async" loading="lazy" />
               </div>
+
               <p class="sys-node__label">PC</p>
               <p class="sys-node__os">Windows / macOS</p>
               <p class="sys-node__install is-plain">PCクライアント</p>
@@ -269,12 +275,6 @@
         <div class="pair">
           <article class="surface pair-panel" id="app">
             <h3>モバイルアプリ</h3>
-            <div class="pair-panel__shot pair-panel__shot--mobile" aria-hidden="true">
-              <div class="device-stack device-stack--get">
-                <div class="device device--ipad">
-                  <div class="device__bezel device__bezel--landscape">
-                    <img class="device__screen-img" src="hero/ipad.png?v=33" alt="" width="1024" height="711" decoding="async" loading="lazy" />
-                  </div>
                 </div>
                 <div class="device device--iphone">
                   <div class="device__bezel device__bezel--phone">
@@ -325,9 +325,6 @@
 
           <article class="surface pair-panel" id="pc">
             <h3>PC クライアント</h3>
-            <div class="pair-panel__shot pair-panel__shot--pc" aria-hidden="true">
-              <img src="shots/desktop3-display1.png" alt="" width="1600" height="1000" decoding="async" loading="lazy" />
-            </div>
 
             <p class="pair-panel__lede">
               ZBrushとモバイル端末を接続するため、以下をPCにインストールして起動してください。
