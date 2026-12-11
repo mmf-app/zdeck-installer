@@ -457,26 +457,29 @@ main {
 /* System overview diagram */
 .sys-overview {
   margin-top: 0.35rem;
-  padding: 1.5rem 1.25rem 1.35rem;
+  padding: 1.15rem 1.1rem 1rem;
 }
 
 .sys-overview__flow {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  gap: clamp(0.75rem, 2.5vw, 1.5rem);
+  grid-template-columns: auto auto auto;
+  justify-content: center;
+  column-gap: clamp(1.1rem, 3.2vw, 2rem);
   align-items: center;
+  max-width: 38rem;
+  margin-inline: auto;
 }
 
 .sys-node {
   display: grid;
   justify-items: center;
-  gap: 0.55rem;
+  gap: 0.35rem;
   text-align: center;
 }
 
 .sys-node__icon {
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 2.85rem;
+  height: 2.85rem;
   color: var(--ink);
 }
 
@@ -501,14 +504,14 @@ main {
 }
 
 .sys-node__install {
-  margin: 0.15rem 0 0;
+  margin: 0.05rem 0 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 1.7rem;
-  padding: 0.2rem 0.7rem;
+  min-height: 1.55rem;
+  padding: 0.15rem 0.6rem;
   border-radius: 999px;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--accent-soft);
   background: rgba(232, 137, 58, 0.12);
@@ -518,8 +521,8 @@ main {
 .sys-hub {
   display: grid;
   justify-items: center;
-  gap: 0.45rem;
-  min-width: clamp(7rem, 18vw, 10rem);
+  gap: 0.3rem;
+  min-width: clamp(6.5rem, 14vw, 8.5rem);
 }
 
 .sys-hub__wires {
@@ -570,8 +573,8 @@ main {
 }
 
 .sys-hub__icon {
-  width: 2.6rem;
-  height: 2.6rem;
+  width: 2.35rem;
+  height: 2.35rem;
   color: var(--accent-soft);
 }
 
@@ -593,23 +596,23 @@ main {
 
 .sys-combos {
   list-style: none;
-  margin: 1.35rem 0 0;
-  padding: 1.1rem 0 0;
+  margin: 0.9rem 0 0;
+  padding: 0.75rem 0 0;
   border-top: 1px solid var(--line);
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .sys-combos li {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  min-height: 1.85rem;
-  padding: 0.25rem 0.7rem;
+  gap: 0.3rem;
+  min-height: 1.65rem;
+  padding: 0.2rem 0.6rem;
   border-radius: 999px;
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 600;
   color: var(--ink);
   background: var(--key);
@@ -624,23 +627,23 @@ main {
 /* Connect steps — icon + copy row, not cards */
 .connect-steps {
   list-style: none;
-  margin: 1.5rem 0 0;
+  margin: 1rem 0 0;
   padding: 0;
   display: grid;
-  gap: 1.35rem;
+  gap: 0.75rem;
 }
 
 .connect-step {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
-  gap: 1rem 1.15rem;
+  gap: 0.55rem 0.9rem;
   align-items: start;
 }
 
 .connect-step__icon {
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 0.65rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.55rem;
   display: grid;
   place-items: center;
   color: var(--accent-soft);
@@ -649,20 +652,20 @@ main {
 }
 
 .connect-step__icon svg {
-  width: 1.45rem;
-  height: 1.45rem;
+  width: 1.3rem;
+  height: 1.3rem;
   display: block;
 }
 
 .connect-step__body {
   min-width: 0;
-  padding-top: 0.15rem;
+  padding-top: 0.05rem;
 }
 
 .connect-step__num {
   display: block;
-  margin: 0 0 0.2rem;
-  font-size: 0.72rem;
+  margin: 0 0 0.1rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -670,9 +673,9 @@ main {
 }
 
 .connect-step__title {
-  margin: 0 0 0.3rem;
+  margin: 0 0 0.15rem;
   font-family: var(--brand);
-  font-size: 1.12rem;
+  font-size: 1.05rem;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -680,15 +683,16 @@ main {
 .connect-step__text {
   margin: 0;
   color: var(--muted);
-  font-size: 0.98rem;
+  font-size: 0.95rem;
   max-width: 46ch;
+  line-height: 1.45;
 }
 
 .os-strip {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
-  margin: 1.6rem 0 0;
+  gap: 0.4rem;
+  margin: 1.1rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -1281,27 +1285,32 @@ main {
 
   .sys-overview__flow {
     grid-template-columns: 1fr;
-    gap: 1rem;
+    row-gap: 0.75rem;
+    max-width: none;
   }
 
   .sys-hub {
     min-width: 0;
     width: 100%;
-    order: 0;
   }
 
   .sys-hub__wires {
-    max-width: 14rem;
+    max-width: 12rem;
     margin: 0 auto;
   }
 
   .sys-hub__label {
     max-width: none;
   }
+}
 
-  .connect-step {
-    grid-template-columns: auto minmax(0, 1fr);
-  }
+/* Keep overview + connect as one denser block */
+#overview {
+  padding-bottom: 1.75rem;
+}
+
+#connect {
+  padding-top: 1.75rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
