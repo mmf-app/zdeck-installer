@@ -91,7 +91,126 @@
     </div>
 
     <main>
-      <section id="get" class="section">
+      <section id="overview" class="section">
+        <h2>How it connects</h2>
+        <p class="section__lede">
+          Use the mobile app and PC client on the same Wi-Fi network.
+        </p>
+        <div class="surface sys-overview">
+          <div class="sys-overview__flow" role="img" aria-label="Phone or tablet and PC connected through the same Wi-Fi network">
+            <div class="sys-node">
+              <div class="sys-node__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="6" width="22" height="30" rx="3" />
+                  <path d="M17 32h4" />
+                  <rect x="28" y="14" width="12" height="22" rx="2.5" />
+                  <path d="M32.5 32.5h3" />
+                </svg>
+              </div>
+              <p class="sys-node__label">Phone / tablet</p>
+              <p class="sys-node__os">iOS / Android</p>
+              <p class="sys-node__install">Mobile app</p>
+            </div>
+
+            <div class="sys-hub">
+              <div class="sys-hub__wires" aria-hidden="true">
+                <span class="sys-hub__line"></span>
+                <div class="sys-hub__icon">
+                  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22c6.5-6.5 17.5-6.5 24 0" />
+                    <path d="M17 27c4-4 10-4 14 0" />
+                    <path d="M22 32c1.8-1.8 4.2-1.8 6 0" />
+                    <circle cx="24" cy="36.5" r="1.6" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <span class="sys-hub__line sys-hub__line--right"></span>
+              </div>
+              <p class="sys-hub__label">Same Wi-Fi network</p>
+            </div>
+
+            <div class="sys-node">
+              <div class="sys-node__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="10" width="36" height="22" rx="2.5" />
+                  <path d="M18 38h12" />
+                  <path d="M24 32v6" />
+                </svg>
+              </div>
+              <p class="sys-node__label">PC</p>
+              <p class="sys-node__os">Windows / macOS</p>
+              <p class="sys-node__install">PC client</p>
+            </div>
+          </div>
+          <ul class="sys-combos" aria-label="Supported OS combinations">
+            <li>iOS <span class="sys-combos__x" aria-hidden="true">×</span> Windows</li>
+            <li>iOS <span class="sys-combos__x" aria-hidden="true">×</span> macOS</li>
+            <li>Android <span class="sys-combos__x" aria-hidden="true">×</span> Windows</li>
+            <li>Android <span class="sys-combos__x" aria-hidden="true">×</span> macOS</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="connect" class="section">
+        <p class="section__eyebrow">Connect your devices.</p>
+        <h2>Three simple steps</h2>
+        <p class="section__lede">Turn your phone or tablet into a ZBrush controller.</p>
+        <ol class="connect-steps">
+          <li class="connect-step">
+            <div class="connect-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="2.5" width="10" height="16" rx="2" />
+                <path d="M12 14.5v-6" />
+                <path d="M9.5 11 12 8.5 14.5 11" />
+                <path d="M10 20.5h4" />
+              </svg>
+            </div>
+            <div class="connect-step__body">
+              <span class="connect-step__num">STEP 01</span>
+              <h3 class="connect-step__title">Install the apps</h3>
+              <p class="connect-step__text">Install the mobile app on your phone or tablet, and the PC client on your computer.</p>
+            </div>
+          </li>
+          <li class="connect-step">
+            <div class="connect-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 10.5c4.2-4.2 10.8-4.2 15 0" />
+                <path d="M7.5 13.5c2.6-2.6 6.4-2.6 9 0" />
+                <path d="M10.5 16.5c1.1-1.1 2.9-1.1 4 0" />
+                <circle cx="12" cy="19" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="connect-step__body">
+              <span class="connect-step__num">STEP 02</span>
+              <h3 class="connect-step__title">Join the same Wi-Fi</h3>
+              <p class="connect-step__text">Connect your phone or tablet and your PC to the same Wi-Fi network.</p>
+            </div>
+          </li>
+          <li class="connect-step">
+            <div class="connect-step__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="4" width="19" height="12.5" rx="2" />
+                <path d="M8 20h8" />
+                <path d="M12 16.5V20" />
+                <path d="M9.5 10.5 12 8l2.5 2.5" />
+                <path d="M12 8v5" />
+              </svg>
+            </div>
+            <div class="connect-step__body">
+              <span class="connect-step__num">STEP 03</span>
+              <h3 class="connect-step__title">Connect and start sculpting</h3>
+              <p class="connect-step__text">Link the devices and start controlling ZBrush.</p>
+            </div>
+          </li>
+        </ol>
+        <ul class="os-strip" aria-label="Supported platforms">
+          <li>iOS</li>
+          <li>Android</li>
+          <li>Windows</li>
+          <li>macOS</li>
+        </ul>
+      </section>
+
+      <section id="get" class="section"
         <h2>How to install</h2>
         <p class="section__lede section__lede--strong">
           You need both the <strong>mobile app</strong> and the <strong>PC client</strong>.
