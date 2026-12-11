@@ -1,0 +1,79 @@
+# LP プラン一覧コピー（現行）
+# 修正したらこのファイルを渡してください。ja / en を HTML に反映します。
+
+section:
+  ja: プラン一覧
+  en: Plans
+
+plans:
+  - id: free
+    name: Free
+    price: "¥0"
+    unit:
+      ja: ""
+      en: ""
+    note:
+      ja: お試し利用
+      en: Try it out
+
+  - id: lite
+    name: Lite
+    price: "¥1,480"
+    unit:
+      ja: 買い切り
+      en: one-time
+    note:
+      ja: 基本操作を無期限で
+      en: Core controls, no time limit
+
+  - id: pro
+    name: Pro
+    price: "¥2,980"
+    unit:
+      ja: 買い切り
+      en: one-time
+    note:
+      ja: シート・グループ・マクロまで
+      en: Sheets, groups, and macros
+
+comparison:
+  heading:
+    ja: 機能対応表
+    en: Feature comparison
+  rows:
+    - feature:
+        ja: 利用期間
+        en: Availability
+      free: { ja: 3日間, en: 3 days }
+      lite: { ja: 無期限, en: Unlimited }
+      pro: { ja: 無期限, en: Unlimited }
+    - feature:
+        ja: 基本操作タイル
+        en: Basic operation tiles
+      free: { ja: 一部制限, en: Limited }
+      lite: yes
+      pro: yes
+    - feature:
+        ja: タイル数制限なし
+        en: Unlimited tiles
+      free: no
+      lite: yes
+      pro: yes
+    - feature:
+        ja: シート数制限なし
+        en: Unlimited sheets
+      free: no
+      lite: no
+      pro: yes
+    - feature:
+        ja: グループタイル
+        en: Group tiles
+      free: no
+      lite: no
+      pro: yes
+    - feature:
+        ja: マルチアクション
+        en: Multi-action
+      free: no
+      lite: no
+      pro: yes

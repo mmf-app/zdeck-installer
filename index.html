@@ -405,34 +405,75 @@
 
       <section id="pricing" class="section">
         <h2>プラン一覧</h2>
+        
         <div class="price-row">
           <article class="surface price-card">
             <h3>Free</h3>
             <p class="price"><span class="price__value">¥0</span></p>
-            <ul>
-              <li>初回起動から3日間利用可能</li>
-              <li>利用できる機能には一部制限あり</li>
-            </ul>
+            <p class="price-card__note">お試し利用</p>
           </article>
           <article class="surface price-card">
             <h3>Lite</h3>
             <p class="price"><span class="price__value">¥1,480</span><span class="price__unit">買い切り</span></p>
-            <ul>
-              <li>無期限で利用可能</li>
-              <li>タイル数制限なし</li>
-              <li>基本操作タイル全て利用可能</li>
-            </ul>
+            <p class="price-card__note">基本操作を無期限で</p>
           </article>
           <article class="surface price-card">
             <h3>Pro</h3>
             <p class="price"><span class="price__value">¥2,980</span><span class="price__unit">買い切り</span></p>
-            <ul>
-              <li>Lite の内容をすべて含む</li>
-              <li>シート数制限なし</li>
-              <li>タイルのグループ化が利用可能</li>
-              <li>マルチアクション(マクロ)が利用可能</li>
-            </ul>
+            <p class="price-card__note">シート・グループ・マクロまで</p>
           </article>
+        </div>
+
+        <h3 class="compare-heading">機能対応表</h3>
+        <div class="compare-wrap" role="region" aria-label="プラン別の機能対応表" tabindex="0">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col">機能</th>
+                <th scope="col">Free</th>
+                <th scope="col">Lite</th>
+                <th scope="col">Pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">利用期間</th>
+                <td>3日間</td>
+                <td>無期限</td>
+                <td>無期限</td>
+              </tr>
+              <tr>
+                <th scope="row">基本操作タイル</th>
+                <td>一部制限</td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+              </tr>
+              <tr>
+                <th scope="row">タイル数制限なし</th>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+              </tr>
+              <tr>
+                <th scope="row">シート数制限なし</th>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+              </tr>
+              <tr>
+                <th scope="row">グループタイル</th>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+              </tr>
+              <tr>
+                <th scope="row">マルチアクション</th>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-no" aria-label="非対応">—</span></td>
+                <td><span class="compare-yes" aria-label="対応">○</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 

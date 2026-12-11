@@ -1285,6 +1285,13 @@ main {
   margin: 0 0 0.35rem;
 }
 
+.price-card__note {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
 .price-card ul {
   margin: 0;
   padding-left: 1.15rem;
@@ -1294,6 +1301,80 @@ main {
 
 .price-card li {
   margin: 0.35rem 0;
+}
+
+/* Plan feature matrix — common SaaS comparison pattern */
+.compare-heading {
+  margin: 2rem 0 0.85rem;
+  font-family: var(--brand);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.compare-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--panel);
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 0.85rem 1rem;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+.compare-table thead th {
+  background: var(--raised);
+  font-family: var(--brand);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.compare-table tbody th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink);
+  background: transparent;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--panel);
+  box-shadow: 1px 0 0 var(--line);
+}
+
+.compare-table tbody td {
+  color: var(--muted);
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.compare-table thead th:first-child,
+.compare-table tbody th {
+  text-align: left;
+}
+
+.compare-yes {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.compare-no {
+  color: #6e6e6e;
 }
 
 .price {
